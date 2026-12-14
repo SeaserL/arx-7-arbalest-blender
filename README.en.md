@@ -1,6 +1,6 @@
 # ARX-7 Arbalest — First Contact
 
-**[简体中文](README.md) · [Editable Blender scene](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) · [Watch the short](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) · [4K master](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4)**
+**[简体中文](README.md) · [日本語](README.ja.md) · [Editable Blender scene](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) · [Watch the short](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) · [4K master](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4)**
 
 What would it feel like to climb into the Arbalest from *Full Metal Panic!*?
 
@@ -19,7 +19,7 @@ This unofficial Blender fan film runs **53.5 seconds at 24 fps**. The repository
 | [Medium](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-2560.mp4) | 2560 × 1152 | 105 MB |
 | [Lightweight](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) | 1920 × 864 | 64 MB |
 
-The three videos share a 20∶9 frame, nine chapters, English dialogue and burned-in Simplified Chinese subtitles. [English SRT](subtitles/en.srt) · [中文 SRT](subtitles/zh-Hans.srt) · [SHA-256 checksums](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/SHA256SUMS.txt)
+The three videos share a 20∶9 frame, nine chapters, English dialogue and burned-in Simplified Chinese subtitles. [English SRT](subtitles/en.srt) · [中文 SRT](subtitles/zh-Hans.srt) · [日本語字幕](subtitles/ja.srt) · [SHA-256 checksums](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/SHA256SUMS.txt)
 
 Extract the entire **.7z** archive with 7-Zip or a compatible extractor. Allow 1.3 GB for the extracted files. Keep `Displays/` next to `Arbalest.blend`. The four cockpit displays read 5,136 PNGs from that folder. Static textures and sound are packed.
 

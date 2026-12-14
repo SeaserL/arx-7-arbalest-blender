@@ -1,6 +1,6 @@
 # ARX-7 Arbalest · 强弩《初次接触》
 
-**[English](README.en.md) · [下载 Blender 工程](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) · [观看版 MP4](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) · [4K 原片](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4)**
+**[English](README.en.md) · [日本語](README.ja.md) · [下载 Blender 工程](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) · [观看版 MP4](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) · [4K 原片](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4)**
 
 如果坐进《全金属狂潮》的强弩，从驾驶员的眼睛里会看到什么？
 
@@ -21,7 +21,7 @@
 | [2560 宽屏版](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-2560.mp4) | 2560 × 1152 | 105 MB |
 | [轻量播放版](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) | 1920 × 864 | 64 MB |
 
-所有版本均保留 20∶9 原构图、24 fps、九个章节、英文配音和画面内中文字幕。[简体中文字幕](subtitles/zh-Hans.srt) · [English subtitles](subtitles/en.srt) · [SHA-256 校验值](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/SHA256SUMS.txt)
+所有版本均保留 20∶9 原构图、24 fps、九个章节、英文配音和画面内中文字幕。[简体中文字幕](subtitles/zh-Hans.srt) · [English subtitles](subtitles/en.srt) · [日本語字幕](subtitles/ja.srt) · [SHA-256 校验值](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/SHA256SUMS.txt)
 
 1. 下载上表中的 **Blender 工程**。GitHub 的源码压缩包只包含代码和预览。
 2. 用 7-Zip 等工具完整解压，预留约 1.3 GB。保持 `Arbalest.blend` 和 `Displays/` 在同一目录。
