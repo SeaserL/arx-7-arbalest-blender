@@ -14,6 +14,7 @@ This unofficial Blender fan film runs **53.5 seconds at 24 fps**. The repository
 
 | Download | Contents | Size |
 | --- | --- | ---: |
+| [Arbalest-Study.blend](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Study.blend) | Animated exterior only, ready to open | 1.9 MB |
 | [Blender 4.5 LTS scene](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) | Editable model, pilot, cockpit, hangar, camera animation, four display sequences and stereo mix | 285 MB |
 | [4K master](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4) | 3840 × 1728 | 347 MB |
 | [Medium](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-2560.mp4) | 2560 × 1152 | 105 MB |
@@ -34,6 +35,12 @@ Open the file in Blender 4.5 LTS. Press Space to play, Numpad 0 for the camera a
 | ![Articulated right hand](docs/images/hand.jpg) | ![Level view of the tree line](docs/images/horizon.jpg) |
 
 ## Build a motion study from source
+
+[Download the ready-to-open study](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Study.blend) or generate it from source. Both images below are from the study file.
+
+| Standing | Kneeling |
+| --- | --- |
+| ![Standing motion study](docs/images/study-63.jpg) | ![Kneeling motion study](docs/images/study-334.jpg) |
 
 Run this command from the repository root with Blender 4.5 LTS on your PATH. The script creates a new file and refuses to overwrite an existing one.
 

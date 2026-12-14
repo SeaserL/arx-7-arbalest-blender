@@ -12,6 +12,7 @@
 
 | ファイル | 内容 | サイズ |
 | --- | --- | ---: |
+| [Arbalest-Study.blend](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Study.blend) | 外装と動作のみ。直接開ける練習用シーン | 1.9 MB |
 | [Blender 4.5 LTS シーン](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) | 機体、操縦席、搭乗者、格納庫、カメラ、モニター映像、音声 | 285 MB |
 | [4K 版](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4) | 3840 × 1728 | 347 MB |
 | [中画質版](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-2560.mp4) | 2560 × 1152 | 105 MB |
@@ -34,6 +35,12 @@
 色調整、光学効果、視界表示、字幕は映像の仕上げ段階で追加しています。シーン単体のレンダリングとは見え方が異なります。
 
 ## 外装と関節の動きをコードから生成する
+
+[生成済みの練習用ファイル](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Study.blend)も用意しました。
+
+| 直立 | 片膝立ち |
+| --- | --- |
+| ![外装の全身像](docs/images/study-63.jpg) | ![膝の動き](docs/images/study-334.jpg) |
 
 リポジトリのルートで次のコマンドを実行します。Blender 本体以外の追加パッケージは不要です。
 

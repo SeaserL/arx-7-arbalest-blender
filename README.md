@@ -16,12 +16,13 @@
 
 | 文件 | 内容 | 体积 |
 | --- | --- | ---: |
+| [Arbalest-Study.blend](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Study.blend) | 仅机体和动作，直接用 Blender 打开 | 1.9 MB |
 | [Blender 工程](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Blender-4.5.7z) | 机体、驾驶员、座舱、整备库、动画、屏幕序列与混音 | 285 MB |
 | [4K 母片](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-4K.mp4) | 3840 × 1728，适合查看面甲、指节和仪表特写 | 347 MB |
 | [2560 宽屏版](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-2560.mp4) | 2560 × 1152 | 105 MB |
 | [轻量播放版](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-First-Contact-1920.mp4) | 1920 × 864 | 64 MB |
 
-所有版本均保留 20∶9 原构图、24 fps、九个章节、英文配音和画面内中文字幕。[简体中文字幕](subtitles/zh-Hans.srt) · [English subtitles](subtitles/en.srt) · [日本語字幕](subtitles/ja.srt) · [SHA-256 校验值](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/SHA256SUMS.txt)
+三个视频版本均保留 20∶9 原构图、24 fps、九个章节、英文配音和画面内中文字幕。[简体中文字幕](subtitles/zh-Hans.srt) · [English subtitles](subtitles/en.srt) · [日本語字幕](subtitles/ja.srt) · [SHA-256 校验值](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/SHA256SUMS.txt)
 
 1. 下载上表中的 **Blender 工程**。GitHub 的源码压缩包只包含代码和预览。
 2. 用 7-Zip 等工具完整解压，预留约 1.3 GB。保持 `Arbalest.blend` 和 `Displays/` 在同一目录。
@@ -43,7 +44,13 @@
 
 ## 从代码生成会动的强弩
 
-只想研究外甲建模、膝关节逆向运动学和手指的动作时，可以在仓库根目录运行下面的命令。需要 Blender 4.5 LTS，命令中的 `blender` 可替换为本机可执行文件的路径。
+[直接打开独立机体文件](https://github.com/SeaserL/arx-7-arbalest-blender/releases/download/v1.0.0/Arbalest-Study.blend) 或运行脚本自行生成。下图来自独立机体文件。
+
+| 站立姿态 | 单膝落地 |
+| --- | --- |
+| ![独立模型的全身比例](docs/images/study-63.jpg) | ![独立模型的落膝姿态](docs/images/study-334.jpg) |
+
+要研究外甲建模、膝关节逆向运动学和手指的动作，可以在仓库根目录运行下面的命令。需要 Blender 4.5 LTS，命令中的 `blender` 可替换为本机可执行文件的路径。
 
 ```sh
 blender --background --factory-startup --python-exit-code 1 --python scripts/build_arbalest.py -- --output Arbalest-Study.blend
