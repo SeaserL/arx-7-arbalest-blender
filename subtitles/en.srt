@@ -1,0 +1,20 @@
+1
+00:00:21,260 --> 00:00:23,842
+State your name, rank, and service number.
+
+2
+00:00:23,976 --> 00:00:26,930
+Sergeant Sousuke Sagara. B-3128.
+
+3
+00:00:27,011 --> 00:00:28,155
+Voiceprint matched.
+
+4
+00:00:28,232 --> 00:00:31,410
+Seal the hatch.
+Mode four. Bilateral, three point five.
+
+5
+00:00:31,472 --> 00:00:33,719
+Mode four. Link established.

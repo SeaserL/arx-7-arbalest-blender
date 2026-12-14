@@ -1,0 +1,6 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.srt text eol=lf
+*.gif binary
+*.jpg binary
